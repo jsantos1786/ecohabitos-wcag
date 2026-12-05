@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión | EcoHábitos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="index.html">🌱 EcoHábitos</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="login.html" aria-current="page">Iniciar sesión</a></li>
+          <li><a href="registro.html">Crear cuenta</a></li>
+          <li><a href="panel.html">Mi panel</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="btn secondary" id="theme-toggle" aria-pressed="false">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <h1>Iniciar sesión</h1>
+    <p>Los campos marcados con * son obligatorios.</p>
+
+    <div>
+      <div class="summary" tabindex="-1" role="alert" hidden>
+        <h2>Corrige los siguientes errores:</h2>
+        <ul></ul>
+      </div>
+
+      <form data-validate data-redirect="panel.html" aria-labelledby="titulo-form">
+        <h2 id="titulo-form" class="sr-only">Formulario de acceso</h2>
+        <div class="field">
+          <label for="correo">Correo electrónico *</label>
+          <p class="hint" id="correo-hint">Ejemplo: nombre@correo.com</p>
+          <input type="email" id="correo" name="correo" autocomplete="email" required
+                 data-label="El correo" aria-describedby="correo-hint correo-error">
+          <p class="error-msg" id="correo-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="clave">Contraseña *</label>
+          <div class="pw-row">
+            <input type="password" id="clave" name="clave" autocomplete="current-password" required minlength="8"
+                   data-label="La contraseña" aria-describedby="clave-error">
+            <button type="button" class="btn secondary" data-toggle-pw="clave" aria-pressed="false">Mostrar</button>
+          </div>
+          <p class="error-msg" id="clave-error" hidden></p>
+        </div>
+        <button type="submit" class="btn">Entrar</button>
+      </form>
+
+      <div class="status" tabindex="-1" role="status" hidden>Acceso correcto. Redirigiendo a tu panel…</div>
+    </div>
+
+    <p>¿No tienes cuenta? <a href="registro.html">Crea una aquí</a>.</p>
+  </main>
+
+  <footer class="site">
+    <ul>
+      <li><a href="mailto:ayuda@ecohabitos.example">Ayuda y contacto</a></li>
+      <li><a href="index.html">Inicio</a></li>
+    </ul>
+    <p>© 2026 EcoHábitos · Prototipo académico — Interacción Humano Computador, UTM</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

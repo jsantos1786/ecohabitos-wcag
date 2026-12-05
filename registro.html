@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta | EcoHábitos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="index.html">🌱 EcoHábitos</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+          <li><a href="registro.html" aria-current="page">Crear cuenta</a></li>
+          <li><a href="panel.html">Mi panel</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="btn secondary" id="theme-toggle" aria-pressed="false">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <h1>Crear cuenta</h1>
+    <p>Los campos marcados con * son obligatorios.</p>
+
+    <div>
+      <div class="summary" tabindex="-1" role="alert" hidden>
+        <h2>Corrige los siguientes errores:</h2>
+        <ul></ul>
+      </div>
+
+      <form data-validate data-redirect="panel.html" aria-labelledby="titulo-form">
+        <h2 id="titulo-form" class="sr-only">Formulario de registro</h2>
+        <div class="field">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="name" required minlength="3"
+                 data-label="El nombre" aria-describedby="nombre-error">
+          <p class="error-msg" id="nombre-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="correo">Correo electrónico *</label>
+          <p class="hint" id="correo-hint">Ejemplo: nombre@correo.com</p>
+          <input type="email" id="correo" name="correo" autocomplete="email" required
+                 data-label="El correo" aria-describedby="correo-hint correo-error">
+          <p class="error-msg" id="correo-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="clave">Contraseña *</label>
+          <p class="hint" id="clave-hint">Mínimo 8 caracteres, con al menos una letra y un número.</p>
+          <div class="pw-row">
+            <input type="password" id="clave" name="clave" autocomplete="new-password" required minlength="8"
+                   data-label="La contraseña" data-pattern="^(?=.*[A-Za-z])(?=.*\d).+$"
+                   data-pattern-msg="La contraseña debe incluir al menos una letra y un número."
+                   aria-describedby="clave-hint clave-error">
+            <button type="button" class="btn secondary" data-toggle-pw="clave" aria-pressed="false">Mostrar</button>
+          </div>
+          <p class="error-msg" id="clave-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="clave2">Repite la contraseña *</label>
+          <input type="password" id="clave2" name="clave2" autocomplete="new-password" required
+                 data-label="La confirmación" data-match="clave" aria-describedby="clave2-error">
+          <p class="error-msg" id="clave2-error" hidden></p>
+        </div>
+        <button type="submit" class="btn">Crear cuenta</button>
+      </form>
+
+      <div class="status" tabindex="-1" role="status" hidden>Cuenta creada con éxito. Redirigiendo a tu panel…</div>
+    </div>
+
+    <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a>.</p>
+  </main>
+
+  <footer class="site">
+    <ul>
+      <li><a href="mailto:ayuda@ecohabitos.example">Ayuda y contacto</a></li>
+      <li><a href="index.html">Inicio</a></li>
+    </ul>
+    <p>© 2026 EcoHábitos · Prototipo académico — Interacción Humano Computador, UTM</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

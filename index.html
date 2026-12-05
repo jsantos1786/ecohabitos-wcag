@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | EcoHábitos</title>
+  <meta name="description" content="EcoHábitos: registra tus hábitos sostenibles y reduce tu huella ambiental.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="index.html">🌱 EcoHábitos</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+          <li><a href="registro.html">Crear cuenta</a></li>
+          <li><a href="panel.html">Mi panel</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="btn secondary" id="theme-toggle" aria-pressed="false">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <h1 id="titulo">Pequeños hábitos, gran impacto en el planeta</h1>
+        <p>EcoHábitos te ayuda a registrar cada día acciones sostenibles: reciclar, ahorrar agua, usar transporte limpio y más.</p>
+        <p><a class="btn" href="registro.html">Crear mi cuenta gratis</a>
+           <a class="btn secondary" href="login.html">Ya tengo cuenta</a></p>
+      </div>
+      <svg role="img" aria-labelledby="svg-t svg-d" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+        <title id="svg-t">Ilustración de un planeta con una planta</title>
+        <desc id="svg-d">Un planeta verde y azul con una planta joven creciendo sobre él.</desc>
+        <rect width="400" height="300" fill="#dff3e7"/>
+        <circle cx="200" cy="170" r="100" fill="#1d6fb8"/>
+        <path d="M130 140c40-30 60 10 90-10s50 30 30 70-70 30-100 10-50-40-20-60z" fill="#0b5d3b"/>
+        <path d="M200 70v50" stroke="#0b5d3b" stroke-width="8" stroke-linecap="round"/>
+        <path d="M200 90c-35 0-40-30-40-30s35-5 40 30zM200 100c35 0 40-30 40-30s-35-5-40 30z" fill="#0b5d3b"/>
+      </svg>
+    </section>
+
+    <section aria-labelledby="como">
+      <h2 id="como">¿Cómo funciona?</h2>
+      <ul class="cards">
+        <li class="card"><h3>1. Crea tu cuenta</h3><p>Regístrate en menos de un minuto con un formulario claro y accesible.</p></li>
+        <li class="card"><h3>2. Elige tus hábitos</h3><p>Añade las acciones sostenibles que quieres cumplir cada día.</p></li>
+        <li class="card"><h3>3. Sigue tu progreso</h3><p>Marca lo completado y mira tu avance en el panel.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site">
+    <ul>
+      <li><a href="mailto:ayuda@ecohabitos.example">Ayuda y contacto</a></li>
+      <li><a href="login.html">Acceso</a></li>
+    </ul>
+    <p>© 2026 EcoHábitos · Prototipo académico — Interacción Humano Computador, UTM</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
